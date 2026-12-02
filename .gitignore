@@ -12,3 +12,7 @@ __pycache__/
 storage/
 **/prisma/*.db
 **/prisma/*.db-journal
+
+# vendored upstream clones (keep local, do not publish)
+agent/hermes-agent/
+
