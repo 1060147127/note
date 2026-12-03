@@ -13,6 +13,10 @@ storage/
 **/prisma/*.db
 **/prisma/*.db-journal
 
+# local editor / harness tooling
+.cursor/
+.dsh/
+
 # vendored upstream clones (keep local, do not publish)
 agent/hermes-agent/
 
